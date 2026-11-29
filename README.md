@@ -1,3 +1,3 @@
-- I'm Josh, just finished up my Bachelor's in CS. Currently working on my Master's for CS/Cybersecurity 
-- All Projects I work on will be frequently updated here 
+All projects I work on eventually get brought onto here.
+I'm a Systems engineer who automates IT and security operations
 
